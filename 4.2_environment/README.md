@@ -74,8 +74,10 @@ Because YouTube is hosted on Google’s hyperscale data‑centre fleet, its indi
 - **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
 - **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
 ## ) Two concrete recommendations
+For the operator: The operator should expand region-level transparency by publishing more detailed data on electricity consumption, carbon intensity, Water Usage Effectiveness (WUE) and peak-day capacity. Within the next year, it should also prioritise heat-reuse projects, such as supplying nearby homes or businesses with recovered data-centre heat, where local infrastructure permits. Introducing carbon-aware workload scheduling would further reduce emissions by shifting flexible computing tasks to periods when renewable electricity is more readily available.
 
 
+For the platform: The platform should make carbon-aware scheduling the default for non-urgent tasks, automatically directing background workloads towards regions and time periods with lower carbon intensity. It should also optimise video streaming through more efficient codecs and adaptive bitrates, reducing energy and bandwidth consumption without compromising the user experience. Finally, publishing more granular environmental impact data would improve accountability and help users understand the environmental consequences of their digital consumption.
 ---
 
 ## References (numbered list with links)
